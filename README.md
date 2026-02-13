@@ -6,11 +6,11 @@
 **Fitt** is a full-stack virtual gym trainer that leverages real-time pose landmark detection to analyze and correct exercise posture. By utilizing computer vision and a pre-trained model, Fitt provides immediate feedback, helping users refine their workout techniques.  
 
 ## **Features**  
-✅ **Real-Time Posture Correction** – Uses a computer vision model to detect and analyze user posture during exercises.  
-✅ **Instant Feedback** – Provides live feedback on workout form, helping users correct their movements dynamically.  
-✅ **Personalized Training** – Analyzes sample exercise videos to generate adaptive rules for guiding new users.  
-✅ **Progress Tracking** – Tracks user performance over time, offering insights to improve workout efficiency.  
-✅ **Seamless UI/UX** – Built with **React** and **Tailwind CSS**, ensuring a responsive and visually appealing interface.  
+**Real-Time Posture Correction** – Uses a computer vision model to detect and analyze user posture during exercises.  
+**Instant Feedback** – Provides live feedback on workout form, helping users correct their movements dynamically.  
+**Personalized Training** – Analyzes sample exercise videos to generate adaptive rules for guiding new users.  
+**Progress Tracking** – Tracks user performance over time, offering insights to improve workout efficiency.  
+**Seamless UI/UX** – Built with **React** and **Tailwind CSS**, ensuring a responsive and visually appealing interface.  
 
 ## **Tech Stack**  
 - **Frontend:** React, Tailwind CSS  
